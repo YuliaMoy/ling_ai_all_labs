@@ -1,7 +1,7 @@
 from google import genai
 
 # 1. Налаштування клієнта
-API_KEY = 'AIzaSyAIMbsqgbrDdw8nL8MPgTN2OFsMJzB-8PI'
+API_KEY = ''
 client = genai.Client(api_key=API_KEY)
 
 # 2. Створення сесії чату з актуальною моделлю
